@@ -18,7 +18,9 @@ Archivo README.md con los siguientes elementos: Instalación Uso Créditos Licen
 
 
 DIAGRAMA
-![](https://goo.gl/images/DWrUPb)
+
+
+
 
 
 USO
