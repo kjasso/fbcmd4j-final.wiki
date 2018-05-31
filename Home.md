@@ -19,7 +19,7 @@ Archivo README.md con los siguientes elementos: Instalación Uso Créditos Licen
 
 DIAGRAMA
 
-![](dIAGRAMA )
+SE ENCUENTRA EN ISSUES DEL PROYECTO.
 
 
 
