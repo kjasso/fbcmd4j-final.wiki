@@ -66,6 +66,6 @@ EXPORTAR ARCHIVO CREAR ARCHIVO. JAR EJECUTAR ARCHIVO
 
 *Abrir la carpeta bin. *Abrir la terminal (utilizar privilegios de administrador en Windows). *Navegar a la carpeta fbcmd4j/bin donde se encuentra el archivo fbcmd4j.jar. *Ejecutar el comando java -jar fbcmd4j.jar.
 
-https://github.com/kjasso/new-fbcmd4j
 
-Wiki con los repositorios solicitados https://github.com/kjasso/new-fbcmd4j
+
+Wiki con los repositorios solicitados https://github.com/kjasso/fbcmd4j-final/wiki
